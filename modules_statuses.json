@@ -1,0 +1,7 @@
+{
+    "Auth": true,
+    "Todos": true,
+    "Users": true,
+    "Roles": true,
+    "Permissions": true
+}
